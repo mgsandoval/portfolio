@@ -73,7 +73,7 @@ export default async function ProjectCaseStudy({
           aria-label="Back to Projects"
         >
           <ChevronLeft className="size-3 group-hover:-translate-x-px transition-transform" />
-          Back to Projects
+          Volver
         </Link>
       </div>
       <div className="flex flex-col gap-4">

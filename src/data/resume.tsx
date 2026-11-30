@@ -8,13 +8,12 @@ import { HomeIcon } from "lucide-react";
 export const DATA = {
   name: "Marlon Sandoval",
   initials: "MS",
-  url: "https://mgsandoval.xyz",
+  url: "https://portfolio-marlon-sandoval.vercel.app",
   location: "La Ceiba, Honduras",
-  locationLink: "https://www.google.com/maps/place/la+ceiba+atlantida",
   description:
-    "Web Developer with experience building apps using React, Next.js, and TypeScript. Passionate about building scalable and efficient web applications.",
+    "Desarrollador de Software con experiencia desarrollando aplicaciones web. Apasionado por desarrollar aplicaciones web eficientes y escalables.",
   summary:
-    "I'm a web developer based in **Honduras** who loves building apps, I manage web apps, JWT verification and SQL databases. I'm currently studying Computer Engineering at the Technological University of Honduras. Passionate about learning about my stack and challenges.",
+    "Mi nombre es Marlon Sandoval, soy desarrollador de Software con procedencia hondureña, me implico en el **desarrollo de aplicaciones web para ofrecer soluciones tecnológicas** a personas y emprendimientos. Me dedicaré a **aumentar la eficiencia de tu negocio** y **automatizar procesos que debas hacer todos los días**.",
   avatarUrl: "/me.jpg",
   
   navbar: [
@@ -22,25 +21,22 @@ export const DATA = {
   ],
   contact: {
     social: {
-      GitHub: {
-        name: "GitHub",
-        url: "https://github.com/mgsandoval",
-        icon: Icons.github,
+      email: {
+        name: "¡Envíame un mensaje!",
+        url: "mailto:mgsandoval611@gmail.com?subject=¡Hola%20Marlon!%20Me%20contacto%20contigo%20desde%20tu%20web",
+        icon: Icons.email,
         navbar: true,
       },
-
       LinkedIn: {
         name: "LinkedIn",
         url: "https://linkedin.com/in/marlon-sandoval",
         icon: Icons.linkedin,
-
         navbar: true,
       },
-      email: {
-        name: "Send me an Email!",
-        url: "mailto:gabriel.sandoval6111@gmail.com?subject=Hello%20Marlon!%20I%20found%20you%20on%20your%20portfolio...",
-        icon: Icons.email,
-
+      GitHub: {
+        name: "GitHub",
+        url: "https://github.com/mgsandoval",
+        icon: Icons.github,
         navbar: true,
       },
     },
@@ -48,22 +44,22 @@ export const DATA = {
 
   projects: [
     {
-      title: "Pafisa App",
-      href: "/pafisa-app",
-      slug: "pafisa-app",
-      dates: "November 2025 - Present",
+      title: "Pafisa",
+      href: "/pafisa",
+      slug: "pafisa",
+      dates: "Noviembre 2025 - Noviembre 2026",
       active: true,
       description:
-        "Pafisa is an app which handles product quality and warehouse stock transferring with the integration of SAP B1.",
+        "Pafisa administra la calidad de productos, transferencias de stock entre almacenes y consumo de bobinas con la integración de SAP Business One.",
       technologies: [
-        "Next",
-        "Typescript",
-        "TailwindCSS",
-        "Express",
-        "JavaScript",
+        "Next.js",
+        "Express.js",
         "ASP.NET",
+        "Typescript",
+        "JavaScript",
         "C#",
-        "MSSQL",
+        "Tailwind CSS",
+        "SQL Server",
         "SAP Business One",
       ],
       links: undefined,
