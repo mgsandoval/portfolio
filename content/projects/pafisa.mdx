@@ -1,0 +1,101 @@
+---
+title: "Pafisa"
+summary: "Pafisa administra la calidad de productos, transferencias de stock entre almacenes y consumo de bobinas con la integración de SAP Business One."
+dates: "Noviembre 2025 - Noviembre 2026"
+confidential: false
+stack: ["Next.js",
+        "Express.js",
+        "ASP.NET",
+        "Typescript",
+        "JavaScript",
+        "C#",
+        "Tailwind CSS",
+        "SQL Server",
+        "SAP Business One"]
+images: ["/areas.png", "/calidad.png", "/bodega.png", "/produccion.png", "/incidencias.png", "/roles.png", "/login.png", "/pafisa.png"]
+---
+
+# About Pafisa
+**Pafisa** es una empresa **fabricante de papel higiénico y servilletas** ubicada en **San Pedro Sula, Honduras**; la aplicación **se divide en 4 áreas**: **calidad**, **bodega**, **producción** y **mantenimientos**, las cuales se explican sus problemas y soluciones que implementé.
+
+
+# El área de calidad
+El área de calidad se encarga de manejar y mantener la calidad de los productos, desperdicios y segundas. En esta área:
+- **No había forma de medir la calidad de los productos**: ahora es posible calcular la calidad de cada producto ingresando diferentes parámetros en la aplicación, como peso, diámetro, o largo del producto, y **guardar fotografías** como evidencias.
+
+- **No había forma de administrar desperdicios y segundas** y hacer seguimiento a qué productos y cuánto se desperdiciaba: ahora es posible tener un **registro y seguimiento** de estos productos y **administrarlos fácilmente**.
+
+## Por lo que, para resolver estos problemas:
+- **Hice formularios** en donde los operarios ingresan los parámetros de cada producto, **se comparan con parámetros establecidos para cada producto** y al compararse se calcula la calidad automáticamente.
+
+- **Hice dashboards y reportería** en donde los gerentes pueden hacer seguimiento a la calidad de cada uno de sus productos fácilmente.
+
+- **Hice historiales y auditorías** donde los gerentes pueden hacer seguimiento de cada producto ingresado en la aplicación, ver las evidencias y qué acciones ha hecho cada usuario dentro de la aplicación.
+
+
+# El área de bodega
+El área de bodega es la responsable de la transferencia de productos entre almacenes. En esta área:
+- **No había forma de administrar o hacer seguimiento de la carga y descarga de productos** en los camiones: ahora es posible y se verifica que la cantidad cargada coincida con la cantidad descargada.
+
+- **No había forma de gestionar los marchamos** (o cerrojos de seguridad) utilizados por los camiones: ahora los marchamos se ingresan y se verifican en cada carga y descarga, y deben ser únicos.
+
+- **No había forma de hacer seguimiento a los lotes de productos**: ahora es posible hacer seguimientos gracias a la creación de códigos de barras.
+
+- **No había forma de ingresar la información de forma segura en SAP** sin la autorización de un supervisor: ahora la aplicación se conecta a SAP Business One e ingresa la información, de forma que **el operario nunca toca la interfaz de SAP**.
+
+## Por lo que, para resolver estos problemas:
+- **Hice una forma sencilla de hacer seguimiento a cada carga y descarga** de los camiones; requiere un marchamo y un código de barras, y se verifica que la cantidad de productos descargados coincidan con la cantidad de productos cargados.
+
+- **Los marchamos pueden ser administrados fácilmente**: se pueden agregar o actualizar.
+
+- **Los códigos de barras pueden ser enviados a una impresora Zebra** para imprimirse y pegarlos en la correspondiente tarima que contiene los productos a ser cargados o descargados.
+
+- **Las impresoras Zebra pueden ser fácilmente administradas** en la aplicación para imprimir los códigos de barras.
+
+- **Conexión a SAP Business One para el envío de datos**: los productos, cantidades y marchamos son enviados a SAP para que los operarios envíen los datos de forma segura.
+
+
+# El área de producción
+El área de producción es donde las bobinas utilizadas para crear los productos son movidas y consumidas. En esta área:
+- **El consumo de bobinas y transferencias entre almacenes es gestionado mediante SAP Business One**, utilizando una interfaz gráfica que puede ser confusa y tediosa de usar todos los días: **la aplicación tiene una interfaz mucho más amigable**.
+
+- **Las órdenes de producción que dictan si una bobina puede ser consumida son administradas mediante SAP**, mismo problema con la interfaz de SAP.
+
+- **Solo los supervisores tienen acceso a la interfaz de SAP**: ahora los operarios pueden enviar datos a SAP de forma segura sin tocar la interfaz.
+
+- **No había forma de hacer seguimiento a las bobinas**, mismo caso para el **consumo, transferencias entre almacenes y órdenes de producción**: ahora existe el seguimiento mediante historiales y auditorías.
+
+## Por lo que, para resolver estos problemas:
+- **Los operarios pueden ingresar órdenes de producción fácilmente y de forma segura**, la información es enviada a SAP y una copia de la información es guardada en una base de datos.
+
+- **Los operarios pueden transferir bobinas entre almacenes de forma segura sin tocar SAP**.
+
+- **Cuando se solicita un consumo de una bobina, la solicitud es enviada a un supervisor**, el supervisor confirma que la información sea correcta, **si la información es correcta, el supervisor aprueba el consumo y se procede a consumir la bobina; si la información es incorrecta, el supervisor rechaza la solicitud y no se consume nada**.
+
+- **Una vez la solicitud es aceptada, la orden de producción es liberada en SAP y se marca como completado**.
+
+
+# El área de mantenimiento
+El área de mantenimiento permite gestionar incidentes y problemas de mantenimiento que puedan suceder en las máquinas de las líneas de producción. En esta área:
+
+- **No había manera de registrar el apagado o reinicio de las máquinas.**
+
+- **No había manera de registrar quién o quiénes hicieron mantenimientos a las máquinas.**
+
+- **No había manera de registrar qué tipo de mantenimiento fue efectuado en las máquinas o qué piezas de repuestos usaron los técnicos.**
+
+## Por lo que, para resolver estos problemas:
+- **Los operarios ingresan cuándo se paró la máquina y cuándo se arrancó**, también pueden programar el paro y arranque de las máquinas.
+
+- **Los técnicos pueden crear un nuevo mantenimiento y deben ingresar los nombres de los técnicos involucrados**, el tipo de mantenimiento y si utilizaron repuestos.
+
+- **Los técnicos involucrados en los mantenimientos pueden ser técnicos internos** (contratados por la empresa) **o técnicos externos** (de los proveedores de la empresa), los técnicos internos ingresan sus nombres, mientras que para el caso de los externos se indica el proveedor.
+
+# A tener en cuenta
+- **Cada una de las áreas cuenta con historiales y auditorías**, en los historiales los gerentes pueden ver qué ingresó cada usuario, y en las auditorías pueden ver qué acciones hicieron a través de la aplicación.
+
+- **Cada acción que haga un usuario es registrado en los historiales y auditorías**, por defecto toma su nombre para que se hagan seguimientos por usuario.
+
+- **La aplicación tiene autenticación de usuarios y permite a los administradores gestionar roles y usuarios.**
+
+- **Los roles definen los permisos de cada usuario** al acceso de formularios, historiales, etcétera.
